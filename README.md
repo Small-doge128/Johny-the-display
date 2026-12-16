@@ -49,11 +49,13 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 | Sliding button | 1 | Power button | $ 0.96 |  |
 | Li-Po battery 3.7 V 10 000mAh | 1 | Power | $ 6.46 |  |
 | Step-up converter + charger module | 1 | Giving power to battery | $ 1.22 |  |
+| Socket bar (15pin) | 2 | Holding screws | $  |  |
+| FFC FPC adapter | 1 | Lenghtening e-ink cable | $  |  |
+| FFC FPC cable | 1 | Lenghtening e-ink cable | $  |  |
 | Custom PCB | 1 | For more clean look and thinner just better | $  |  |
 | M3x20 mm screws | 4 | Holding it together | $  (already at home) |  |
 | M3x10 mm screws | 4 | Holding it together | $  (already at home) |  |
 | M3 heat-set inserts | 8 | Holding screws | $  (already at home) |  |
-| Socket bar (15pin) | 2 | Holding screws | $  (already at home) |  |
 | All without shipping |  |  | $  |  |
 | All with shipping |  |  | $  |  |
 
