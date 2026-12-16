@@ -13,6 +13,7 @@ I always wanted a Nintendo DS it felt like the coolest thing to me. Now I have t
 
 # pictures
 
+<img width="915" height="761" alt="image" src="https://github.com/user-attachments/assets/67bac1fa-e86e-4b00-8bd8-0dce9d5a484c" />
 
 # BOM
 
