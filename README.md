@@ -41,7 +41,7 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 
 | Part | Qty | purpose | Price USD (all for one piece) | distributor | Link |
 |------|-----|---------------|-----|------------|------|
-| ESP32-C6 devkitM-1 | 1 | Brains of the operation | $ 21.83 |  |
+| ESP32-C6 devkitM-1 | 1 | Brains of the operation | $ 21.83 (already at home) |  |
 | E-ink display bigger | 1 | Display | $ 34.98 |  |
 | E-ink display smaller | 1 | Display | $ 4.30 |  |
 | E-ink adapter board | 2 | E-ink cable to pins | $ 7.80 ($ 8.50) |  |
@@ -53,9 +53,9 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 | FFC FPC adapter | 1 | Lengthening e-ink cable | $ 1.67 |  |
 | FFC FPC cable | 1 | Lengthening e-ink cable | $ 0.35 |  |
 | Custom PCB | 1 | For more clean look and thinner just better | $ 8.10 |  |
-| M3x20 mm screws | 4 | Holding it together | $  (already at home) |  |
-| M3x10 mm screws | 4 | Holding it together | $  (already at home) |  |
-| M3 heat-set inserts | 8 | Holding screws | $  (already at home) |  |
-| All without shipping |  |  | $  |  |
-| All with shipping (laskakit free shipping yay) |  |  | $  |  |
+| M3x20 mm screws | 4 | Holding it together |  (already at home) |  |
+| M3x10 mm screws | 4 | Holding it together |  (already at home) |  |
+| M3 heat-set inserts | 8 | Holding screws |  (already at home) |  |
+| All without shipping (things I'll buy) |  |  | $ 74.74 |  |
+| All with shipping (laskakit free shipping yay) (things I'll buy) |  |  | $ 83.98 |  |
 
