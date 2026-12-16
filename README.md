@@ -39,7 +39,7 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 
 ## BOM
 
-| Part | Qty | purpose | Price USD | distributor | Link |
+| Part | Qty | purpose | Price USD (all for one piece) | distributor | Link |
 |------|-----|---------------|-----|------------|------|
 | ESP32-C6 devkitM-1 | 1 | Brains of the operation | $ 21.83 |  |
 | E-ink display bigger | 1 | Display | $ 34.98 |  |
