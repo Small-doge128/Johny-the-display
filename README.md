@@ -42,7 +42,8 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 | Part | Qty | purpose | Price USD | distributor | Link |
 |------|-----|---------------|-----|------------|------|
 | LaskaKit ESP32-C6 (16 MB) | 1 | Brains of the operation | $  |  |
-| E-ink display | 2 | Display | $  |  |
+| E-ink display bigger | 1 | Display | $  |  |
+| E-ink display smaller | 1 | Display | $  |  |
 | E-ink adapter board | 2 | E-ink cable to pins | $  |  |
 | Tactile buttons | 8 | For navigating | $ 0.09 |  |
 | Sliding button | 1 | Power button | $ 0.96 |  |
