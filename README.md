@@ -5,7 +5,7 @@ A super duper cool handheld game console in a style of an Nintendo DS. Instead o
 It features two e-inks, eight buttons, 1 000 mAh LI-PO battery, a step up convertor + battery charger in one and mainly an ESP32-C6 devkitM-1, which you can take out and use for other projects. Games are dyno, snake and more to come or you could make.
 
 # dimensions
-PCB - 
+PCB - 123.6mm x 68mm                                                                                                     
 Nintendo DS folded - 
 
 # why did I create it
