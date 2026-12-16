@@ -40,15 +40,18 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 ## BOM
 
 | Part | Qty | purpose | Price USD | distributor | Link |
-|------|-----|------------|-----|------------|------|
-| LaskaKit ESP32-C6 (16 MB) | 1 | Brains of the operation |  |  |
-| E-ink display | 2 | display |  |  |
-| E-ink adapter board | 2 | e-ink cable to pins |  |  |
-| Tactile buttons | 8 | For navigating|  |  |
-| LiPo battery 3.7 V 10 000mAh | 1 | Power |  |  |
-| Step-up converter + charger module | 1 | Giving power to battery |  |  |
-| M3x20 mm screws | 4 | Holding it together |  |  |
-| M3x10 mm screws | 4 | Holding it together |  |  |
-| M3 heat-set inserts | 8 | Holding screws |  |  |
-| Custom PCB | 1 | For more clean look and thinner|  |  |
+|------|-----|---------------|-----|------------|------|
+| LaskaKit ESP32-C6 (16 MB) | 1 | Brains of the operation | $  |  |
+| E-ink display | 2 | display | $  |  |
+| E-ink adapter board | 2 | e-ink cable to pins | $  |  |
+| Tactile buttons | 8 | For navigating | $ 0.09 |  |
+| Sliding button | 1 | power button | $ 0.96 |  |
+| LiPo battery 3.7 V 10 000mAh | 1 | Power | $ 6.46 |  |
+| Step-up converter + charger module | 1 | Giving power to battery | $ 1.22 |  |
+| M3x20 mm screws | 4 | Holding it together | $  |  |
+| M3x10 mm screws | 4 | Holding it together | $  |  |
+| M3 heat-set inserts | 8 | Holding screws | $  |  |
+| Custom PCB | 1 | For more clean look and thinner just better| $  |  |
+| All without shipping |  |  | $  |  |
+| All with shipping |  |  | $  |  |
 
