@@ -49,8 +49,8 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 | Sliding switch | 1 | Power switch | $ 0.96 | laskakit | [Link](https://www.laskakit.cz/en/posuvny-prepinac-3a-250vac-ss-12d06l5/) |
 | Li-Po battery 3.7 V 1 000mAh | 1 | Power | $ 6.46 | laskakit | [Link](https://www.laskakit.cz/en/laskakit-lipol-baterie-902545-1000mah-3-7v-jst-sh-1-0/) |
 | Step-up converter + charger module | 1 | Giving power to battery | $ 1.22 | laskakit | [Link](https://www.laskakit.cz/en/mikro-nabijecka-boost-pro-usb-powerbank-5v--usb-c/) |
-| FFC FPC adapter | 1 | Lengthening e-ink cable | $ 1.67 | laskakit | [Link](https://www.laskakit.cz/en/laskakit-e-paper-ffc-fpc-24pin-atapter/) |
-| FFC FPC cable | 1 | Lengthening e-ink cable | $ 0.35 | laskakit | [Link](https://www.laskakit.cz/en/ffc-fpc-nestineny-flexibilni-kabel-awm-20624-80c-60v-0-5mm-33pin--20cm/) |
+| FFC FPC adapter (24pin) | 1 | Lengthening e-ink cable | $ 1.67 | laskakit | [Link](https://www.laskakit.cz/en/laskakit-e-paper-ffc-fpc-24pin-atapter/) |
+| FFC FPC cable (24pin) | 1 | Lengthening e-ink cable | $ 0.35 | laskakit | [Link](https://www.laskakit.cz/en/ffc-fpc-nestineny-flexibilni-kabel-awm-20624-80c-60v-0-5mm-24pin--6cm/) |
 | Custom PCB | 1 | For more clean look and thinner just better | $ 8.10 | JLCPCB | [Link](https://jlcpcb.com/) |
 | M3x20 mm screws | 4 | Holding it together |  (already at home) |  |  |
 | M3x10 mm screws | 4 | Holding it together |  (already at home) |  |  |
