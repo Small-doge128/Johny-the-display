@@ -44,7 +44,7 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 | ESP32-C6 devkitM-1 | 1 | Brains of the operation | $ 21.83 (already at home) | laskakit | [Link](https://www.laskakit.cz/en/espressif-esp32-c6-devkitm-1-wifi-6--bluetooth-5--zigbee/) |
 | E-ink display bigger | 1 | Display | $ 34.98 | laskakit | [Link](https://www.laskakit.cz/en/good-display-gdeq0426t82-4-26--800x480-epaper-displej-grayscale/#) |
 | E-ink display smaller | 1 | Display | $ 4.30 | laskakit | [Link](https://www.laskakit.cz/en/good-display-gdew0154t8d-1-54--152x152-epaper-displej-grayscale/) |
-| E-ink adapter board | 2 | E-ink cable to pins | $ 7.80 ($ 8.50) | laskakit | [Link](https://www.laskakit.cz/en/good-display-despi-c02-univerzalni-spi-e-paper-adapter/) |
+| E-ink adapter board | 2 | E-ink cable to pins | $ 7.80 | laskakit | [Link](https://www.laskakit.cz/en/good-display-despi-c02-univerzalni-spi-e-paper-adapter/) |
 | Tactile buttons | 8 | For navigating | $ 0.09 | laskakit | [Link](https://www.laskakit.cz/en/tlacitko-smd-6x6x8mm/) |
 | Sliding switch | 1 | Power switch | $ 0.96 | laskakit | [Link](https://www.laskakit.cz/en/posuvny-prepinac-3a-250vac-ss-12d06l5/) |
 | Li-Po battery 3.7 V 1 000mAh | 1 | Power | $ 6.46 | laskakit | [Link](https://www.laskakit.cz/en/laskakit-lipol-baterie-902545-1000mah-3-7v-jst-sh-1-0/) |
