@@ -4,7 +4,7 @@ A super duper cool handheld game console in the style of a Nintendo DS. Instead 
 
 [Onshape model](https://cad.onshape.com/documents/83ef874d3ccfa56200e6023a/w/a87d7caa77b42cb7a5e8646c/e/4d0260f9aa258dbf1f4f45d8)
 
-###AI Disclosure:
+### AI Disclosure:
 During this project, I used AI only to assist in writing firmware, but I tried to understand everything that I wrote.
 
 ## Features
