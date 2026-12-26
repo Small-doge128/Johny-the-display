@@ -45,9 +45,11 @@ During this project, I used AI only to assist in writing firmware, but I tried t
 
 I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have the knowledge and practice in electronics to build my own. I also picked e-ink because it's just so cool, and the black-and-white look and slow refresh rate make it feel even more like a real DS.
 
-## Pictures
+## wiring diagram
 
-<img width="897" height="499" alt="image" src="https://github.com/user-attachments/assets/5006f940-6503-42f5-b36d-c0b5694daa0a" />
+<img width="1116" height="1226" alt="Screenshot_20261226-212200~2" src="https://github.com/user-attachments/assets/ac201d35-bc7d-49d7-a96c-0f17b4e8e0da" />
+
+## Pictures
 
 <img width="915" height="761" alt="image" src="https://github.com/user-attachments/assets/67bac1fa-e86e-4b00-8bd8-0dce9d5a484c" />
 
