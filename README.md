@@ -39,7 +39,7 @@ During this project, I used AI only to assist in writing firmware, but I tried t
 ## Dimensions
 
 - PCB: 123.6 mm x 68 mm
-- Enclosure (folded) : XXX mm x XXX mm x XXX mm
+- Enclosure (folded) : 135.6 mm x 80 mm x 36.5 mm
 
 ## Why I made it
 
