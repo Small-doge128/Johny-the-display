@@ -18,13 +18,18 @@ During this project, I used AI only to assist in writing firmware, but I tried t
 - Games: Dino, Snake, and more to come (or write your own and share!)
 - 3D-printed enclosure with a printed hinge
 
-## step by step guide on firmware
+## Firmware: step by step
 
-1. Install Arduino IDE and In Boards Manager, install esp32 by Espressif Systems.
-2. Library Manager, install GxEPD2 and Adafruit GFX Library.
-3. Under Tools, set Board to ESP32C6 Dev Module and USB CDC On Boot to Enabled. This makes Serial print over the USB cable . Then pick the port.
-4. Make one tab per file: pins.h, buttons.cpp, display.cpp and so on, plus the main .ino. Add them one at a time
-5. test and hope that it works :)
+1. Install the [Arduino IDE](https://www.arduino.cc/en/software) and, in Boards Manager, install **esp32 by Espressif Systems**.
+2. In Library Manager, install **GxEPD2** and **Adafruit GFX Library**.
+3. Under Tools, set:
+   - Board: **ESP32C6 Dev Module**
+   - USB CDC On Boot: **Enabled** (so `Serial` prints over the USB cable)
+   - Flash Size: **16MB**
+   - Port: your board's port
+4. Open the project folder. The sketch has one tab per file: `pins.h`, `buttons.cpp`, `display.cpp` and so on, plus the main `.ino`.
+5. Click Upload. If it won't start, hold **BOOT**, tap **RESET**, then release BOOT and try again.
+6. Test and hope that it works :)
 
 ## Hardware
 
