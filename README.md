@@ -20,7 +20,11 @@ During this project, I used AI only to assist in writing firmware, but I tried t
 
 ## step by step guide on firmware
 
-
+1. Install Arduino IDE and In Boards Manager, install esp32 by Espressif Systems.
+2. Library Manager, install GxEPD2 and Adafruit GFX Library.
+3. Under Tools, set Board to ESP32C6 Dev Module and USB CDC On Boot to Enabled. This makes Serial print over the USB cable . Then pick the port.
+4. Make one tab per file: pins.h, buttons.cpp, display.cpp and so on, plus the main .ino. Add them one at a time
+5. test and hope that it works :)
 
 ## Hardware
 
