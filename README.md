@@ -47,6 +47,8 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 
 ## Pictures
 
+<img width="897" height="499" alt="image" src="https://github.com/user-attachments/assets/5006f940-6503-42f5-b36d-c0b5694daa0a" />
+
 <img width="915" height="761" alt="image" src="https://github.com/user-attachments/assets/67bac1fa-e86e-4b00-8bd8-0dce9d5a484c" />
 
 <img width="1107" height="601" alt="image" src="https://github.com/user-attachments/assets/ec377430-6007-431e-b052-d19f0579b6b3" />
