@@ -79,6 +79,6 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 | M3x20 mm screws | 4 | Holding it together |  (already at home) |  |  |
 | M3x10 mm screws | 4 | Holding it together |  (already at home) |  |  |
 | M3 heat-set inserts | 8 | Holding screws |  (already at home) |  |  |
-| All without shipping (things I'll buy) |  |  | $ 67.36|  |  |
-| All with shipping (laskakit free shipping yay) (things I'll buy) |  |  | $ 83.98 |  |  |
+| Total without shipping (things I'll buy) |  |  | $ 67.36|  |  |
+| Total including shipping (things I'll buy)  |  |  | $ 83.98 |  |  |
 
