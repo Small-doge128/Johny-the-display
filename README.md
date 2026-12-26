@@ -51,6 +51,8 @@ I always wanted a Nintendo DS. It felt like the coolest thing ever. Now I have t
 
 <img width="1107" height="601" alt="image" src="https://github.com/user-attachments/assets/ec377430-6007-431e-b052-d19f0579b6b3" />
 
+<img width="897" height="499" alt="image" src="https://github.com/user-attachments/assets/3f52bef1-eaee-4b7a-a52a-e3f18e37207a" />
+
 <img width="1104" height="595" alt="image" src="https://github.com/user-attachments/assets/51c785e9-bbd4-4c5a-acbc-46d9a5d8f04a" />
 
 <img width="1235" height="879" alt="image" src="https://github.com/user-attachments/assets/e1e20a31-04d5-49e5-9b26-2ef70af49c9d" />
