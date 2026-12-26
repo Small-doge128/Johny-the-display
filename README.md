@@ -18,6 +18,10 @@ During this project, I used AI only to assist in writing firmware, but I tried t
 - Games: Dino, Snake, and more to come (or write your own and share!)
 - 3D-printed enclosure with a printed hinge
 
+## step by step guide on firmware
+
+
+
 ## Hardware
 
 - Screws: 4x M3x20 mm and 4x M3x10 mm
